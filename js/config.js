@@ -5,16 +5,16 @@ const SHOP = { name: "Xưởng In 3D", zalo: "[số Zalo của shop]" };
 const photos = id => [1, 2, 3].map(n => `images/${id}/${n}.jpg`);
 
 const PRODUCTS = [
-  { id: "binh", name: "Bình hoa xoắn", price: 120000, info: "Cao 180 mm, cắm hoa khô", images: photos("binh") },
-  { id: "chau", name: "Chậu cây mini", price: 65000, info: "Đường kính 90 mm", images: photos("chau") },
-  { id: "den", name: "Đèn ngủ tròn", price: 220000, info: "Đường kính 140 mm, chưa gồm bóng LED", images: photos("den") },
-  { id: "dt", name: "Giá đỡ điện thoại", price: 45000, info: "Vừa điện thoại dày đến 12 mm", images: photos("dt") },
-  { id: "day", name: "Kẹp gom dây", price: 30000, info: "4 khe, dài 100 mm", images: photos("day") },
-  { id: "moc", name: "Móc khóa khắc tên", price: 25000, info: "Ghi tên cần khắc ở ô ghi chú", images: photos("moc") },
+  { id: "binh", name: "Bộ cuộn", price: 193000, info: "PETG", images: photos("binh") },
+  { id: "chau", name: "Bộ pat gắn động cơ cho k2 mini", price: 18000, info: "động cơ GA25", images: photos("chau") },
+  { id: "den", name: "Pat cố định thùng fomet", price: 5000, info: "fomet 5mm", images: photos("den") },
+  { id: "dt", name: "Bộ bắn", price: 800000, info: "bánh banh 7mm và dùng động cơ 370", images: photos("dt") },
+  { id: "day", name: "Chống kẹt banh ", price: 120000, info: "dài 14 cm images: photos("day") },
+  { id: "moc", name: "Pat cọt dây bộ nâng ", price: 35000, info: "chiều dài theo ghi chú", images: photos("moc") },
   // 3 mục mới: sửa tên, giá, mô tả
-  { id: "bobanh", name: "bobanh", price: 0, info: "", images: photos("bobanh") },
-  { id: "gap", name: "gap", price: 0, info: "", images: photos("gap") },
-  { id: "luabanh", name: "luabanh", price: 0, info: "", images: photos("luabanh") }
+  { id: "bobanh", name: "bộ bát chống cong/bè trục ", price: 280000, info: "giá/ 1 bánh ", images: photos("bobanh") },
+  { id: "gap", name: "bộ gắp", price: 380000, info: "PETG", images: photos("gap") },
+  { id: "luabanh", name: "Chống kẹt banh cho bộb bắn", price: 100000, info: "GA25 15 rmp", images: photos("luabanh") }
 ];
 
 const COLORS = [["Cam", "#ef6c2f"], ["Xanh dương", "#2f6fe0"], ["Xanh lá", "#2f9e6e"], ["Hồng", "#e0608f"], ["Xám", "#7d8794"]];
